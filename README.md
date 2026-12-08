@@ -24,3 +24,7 @@ But ????
 How do we know if we have switched and how do we check?
 use (git status) command to check the list of branch we created and green font indicates which branch we are currently on.
 
+## My Lesson 3 - Pull Request 
+Now we are about to learn how to use "Pull Request"
+I just created a new branch but this time i didn't use (git branch "branch_name") instead i used (git switch -c "branch_name") which actually creates a new branch and switches to it
+So before we created a branch using (git branch "branch_name") and then used (git switch "branch_name") to switch, but if you use (git switch -c "branch_name")  then u don't have to switch.GIT 
