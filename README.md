@@ -27,4 +27,12 @@ use (git status) command to check the list of branch we created and green font i
 ## My Lesson 3 - Pull Request 
 Now we are about to learn how to use "Pull Request"
 I just created a new branch but this time i didn't use (git branch "branch_name") instead i used (git switch -c "branch_name") which actually creates a new branch and switches to it
-So before we created a branch using (git branch "branch_name") and then used (git switch "branch_name") to switch, but if you use (git switch -c "branch_name")  then u don't have to switch.GIT 
+So before we created a branch using (git branch "branch_name") and then used (git switch "branch_name") to switch, but if you use (git switch -c "branch_name")  then u don't have to switch.GIT git 
+
+## Lesson 4 - Git Clone
+
+So This basically is that if you are a software engineering who just recently got hired and your team is working on a project, but you don't have that project on your local computer yet to work on.
+you use "git clone" to clone that project and strat working on it.
+
+so how to use it :
+
