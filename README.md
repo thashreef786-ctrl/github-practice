@@ -36,3 +36,8 @@ you use "git clone" to clone that project and strat working on it.
 
 so how to use it :
 
+        "I just created a clone using git Clone command 
+        but these details that i'm entering is on original 
+        these contents are new,
+        making sure i can use git pull to pull those content from this original to clone"
+        
