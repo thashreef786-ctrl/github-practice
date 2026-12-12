@@ -36,8 +36,23 @@ you use "git clone" to clone that project and strat working on it.
 
 so how to use it :
 
+Remember Your git stays were ur terminal path stays , So any changes that you do make sure that ur git path also follow where u working at
+Ex: Now if i want to commit or push any changes u do  on D:\Github-Practice\README file  ur terminal path have to be there too, if its in D:\Github-Clone\github-practice it won't work.
+
+These are the commands u need to keep in mind
+
+cd - change folder to
+cd .. - Go back 1 folder
+pwd - to see which folder u currently in or path
+
+or you can directly go to a specific directory using (cd D:\Github-Practice)
+
+
         "I just created a clone using git Clone command 
         but these details that i'm entering is on original 
         these contents are new,
         making sure i can use git pull to pull those content from this original to clone"
+
+        okay i have added these details on my original file now i will use git
+        
         
