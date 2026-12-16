@@ -53,6 +53,18 @@ or you can directly go to a specific directory using (cd D:\Github-Practice)
         these contents are new,
         making sure i can use git pull to pull those content from this original to clone"
 
-        okay i have added these details on my original file now i will use git
+        okay i have added these details on my original file now i will use git pull origin main to get it from original
+
+Once the content is been added it won't show on Visual Studio readme.md file, But it's updated, you might need to exit and reopen orrrrrrrr
+you could use git show HEAD:README.md to see the updated version on terminal viewer once you can see it, to go back to ou terminal path Press 'Q'
+
+OR
+
+use git --no pager show HEAD:README.md
+
+This will show the content and also make sure the cursor is on the terminal to type commands
+
+
         
+
         
