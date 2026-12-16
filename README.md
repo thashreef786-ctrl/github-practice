@@ -53,6 +53,19 @@ or you can directly go to a specific directory using (cd D:\Github-Practice)
         these contents are new,
         making sure i can use git pull to pull those content from this original to clone"
 
-        okay i have added these details on my original file now i will use git
+        okay i have added these details on my original file now i will use git pull origin main
         
-        
+ ## Lesson 5 -Git Fetch
+
+ Again 
+  git pull downloads changes from GitHub and integrates them into your current branch.
+  git fetch downloads information about changes from GitHub but doesn't merge those changes into your current branch.       
+
+  Think of it like this 
+  Imagine your colleague updates project on Github.
+
+  you want to check what they have changed before bringin those changes into you own project
+  That's when git fetch is useful.
+
+  So the content  i'm writing now is in original again now i want to make sure that i can use git fetch and see what collegue has done ;) (Think as if these contents are written by collegue)
+  
