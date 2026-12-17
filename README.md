@@ -63,6 +63,7 @@ OR
 use git --no pager show HEAD:README.md
 
 This will show the content and also make sure the cursor is on the terminal to type commands
+<<<<<<< HEAD
         
         
  ## Lesson 5 -Git Fetch
@@ -78,3 +79,10 @@ This will show the content and also make sure the cursor is on the terminal to t
   That's when git fetch is useful.
 
   So the content  i'm writing now is in original again now i want to make sure that i can use git fetch and see what collegue has done ;) (Think as if these contents are written by collegue)
+=======
+
+
+        
+
+        
+>>>>>>> 0c905d93f2a4499e9876af209eaddb55cebf0122
